@@ -1,0 +1,8 @@
+Datos_Nuevos/
+muestras/
+logs/
+catalogo_ckan/
+.venv/
+__pycache__/
+*.part
+.DS_Store
